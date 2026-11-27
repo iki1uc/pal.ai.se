@@ -10,7 +10,7 @@ WUERFEL ~ 3 x 27 = 81
 CYLINDER ~ 81° ~ zu 729° ~
 Kreis. Cirkel. Klein.
 
-
+LICENSE
 
 NC · iki1uc · Eye Brain Open
 Copyright (c) 2026 iki1uc — Alle Rechte vorbehalten.
